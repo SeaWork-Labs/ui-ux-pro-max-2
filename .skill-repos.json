@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "UI/UX 智能设计。支持 50 种风格、21 种配色、50 种字体搭配、20 种图表及 9 种技术栈（React, Next.js, Vue, Svelte, SwiftUI, React Native, Flutter, Tailwind, shadcn/ui）。功能涵盖规划、构建、设计、实现、审查、修复、优化及重构 UI/UX 代码。适用网站、落地页、仪表盘、电商、SaaS、移动应用等项目。包含按钮、弹窗、导航栏、卡片、表格、表单等组件，支持玻璃拟态、极简主义、暗黑模式等风格。涉及配色、无障碍、动画、布局、排版、间距等主题。集成 shadcn/ui MCP 以便组件搜索与示例参考。"
+}
